@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+}
